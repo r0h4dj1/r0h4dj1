@@ -5,32 +5,32 @@
 <style>text{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Arial,sans-serif}</style>
 <text x="16" y="28" font-size="15" font-weight="600" fill="#1f2328">Languages</text>
 <text x="744" y="27" font-size="11" text-anchor="end" fill="#656d76">BY REPOSITORY CODE VOLUME</text>
-<rect x="16.00" y="44" width="494.94" height="13" rx="1" fill="#3d8b70"/>
-<rect x="511.94" y="44" width="72.17" height="13" rx="1" fill="#6ba48e"/>
-<rect x="585.11" y="44" width="50.95" height="13" rx="1" fill="#94bdae"/>
-<rect x="637.06" y="44" width="28.61" height="13" rx="1" fill="#abcac1"/>
-<rect x="666.66" y="44" width="26.76" height="13" rx="1" fill="#bbc4ce"/>
-<rect x="694.43" y="44" width="48.57" height="13" rx="1" fill="#d3c7ad"/>
+<rect x="16.00" y="44" width="486.29" height="13" rx="1" fill="#3d8b70"/>
+<rect x="503.29" y="44" width="70.17" height="13" rx="1" fill="#6ba48e"/>
+<rect x="574.46" y="44" width="49.53" height="13" rx="1" fill="#94bdae"/>
+<rect x="624.99" y="44" width="30.90" height="13" rx="1" fill="#abcac1"/>
+<rect x="656.89" y="44" width="27.80" height="13" rx="1" fill="#bbc4ce"/>
+<rect x="685.69" y="44" width="57.31" height="13" rx="1" fill="#d3c7ad"/>
 <circle cx="20.00" cy="79" r="4" fill="#3d8b70"/>
-<text x="29.00" y="83" font-size="12" fill="#1f2328">Python 68%</text>
+<text x="29.00" y="83" font-size="12" fill="#1f2328">Python 67%</text>
 <circle cx="262.67" cy="79" r="4" fill="#6ba48e"/>
 <text x="271.67" y="83" font-size="12" fill="#1f2328">TypeScript 10%</text>
 <circle cx="505.33" cy="79" r="4" fill="#94bdae"/>
 <text x="514.33" y="83" font-size="12" fill="#1f2328">JavaScript 7%</text>
 <circle cx="20.00" cy="105" r="4" fill="#abcac1"/>
-<text x="29.00" y="109" font-size="12" fill="#1f2328">HTML 4%</text>
+<text x="29.00" y="109" font-size="12" fill="#1f2328">Shell 4%</text>
 <circle cx="262.67" cy="105" r="4" fill="#bbc4ce"/>
-<text x="271.67" y="109" font-size="12" fill="#1f2328">Shell 4%</text>
+<text x="271.67" y="109" font-size="12" fill="#1f2328">HTML 4%</text>
 <circle cx="505.33" cy="105" r="4" fill="#d3c7ad"/>
-<text x="514.33" y="109" font-size="12" fill="#1f2328">Other 7%</text>
+<text x="514.33" y="109" font-size="12" fill="#1f2328">Other 8%</text>
 <line x1="16" y1="134" x2="744" y2="134" stroke="#d8dee4"/>
 <text x="16" y="161" font-size="15" font-weight="600" fill="#1f2328">Activity</text>
 <text x="744" y="160" font-size="11" text-anchor="end" fill="#656d76">LAST 12 MONTHS</text>
 <line x1="16" y1="184.0" x2="744" y2="184.0" stroke="#d8dee4" opacity="0.65"/>
 <line x1="16" y1="222.0" x2="744" y2="222.0" stroke="#d8dee4" opacity="0.65"/>
 <line x1="16" y1="260.0" x2="744" y2="260.0" stroke="#d8dee4" opacity="0.65"/>
-<polyline points="16.0,254.6 30.0,257.3 44.0,224.7 58.0,232.9 72.0,203.0 86.0,235.6 100.0,184.0 114.0,216.6 128.0,216.6 142.0,260.0 156.0,254.6 170.0,200.3 184.0,260.0 198.0,243.7 212.0,260.0 226.0,260.0 240.0,222.0 254.0,219.3 268.0,251.9 282.0,224.7 296.0,238.3 310.0,260.0 324.0,249.1 338.0,238.3 352.0,235.6 366.0,243.7 380.0,222.0 394.0,211.1 408.0,211.1 422.0,254.6 436.0,249.1 450.0,213.9 464.0,243.7 478.0,260.0 492.0,232.9 506.0,241.0 520.0,249.1 534.0,249.1 548.0,260.0 562.0,249.1 576.0,260.0 590.0,216.6 604.0,192.1 618.0,213.9 632.0,243.7 646.0,260.0 660.0,260.0 674.0,254.6 688.0,243.7 702.0,260.0 716.0,254.6 730.0,254.6 744.0,260.0" fill="none" stroke="#347f62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<polyline points="16.0,258.6 30.0,242.4 44.0,246.4 58.0,231.5 72.0,247.8 86.0,222.0 100.0,238.3 114.0,238.3 128.0,260.0 142.0,257.3 156.0,230.1 170.0,260.0 184.0,251.9 198.0,260.0 212.0,260.0 226.0,241.0 240.0,239.6 254.0,255.9 268.0,242.4 282.0,249.1 296.0,260.0 310.0,254.6 324.0,249.1 338.0,247.8 352.0,251.9 366.0,241.0 380.0,235.6 394.0,235.6 408.0,257.3 422.0,254.6 436.0,236.9 450.0,251.9 464.0,260.0 478.0,246.4 492.0,250.5 506.0,254.6 520.0,254.6 534.0,260.0 548.0,254.6 562.0,260.0 576.0,238.3 590.0,226.1 604.0,236.9 618.0,251.9 632.0,260.0 646.0,260.0 660.0,257.3 674.0,251.9 688.0,260.0 702.0,257.3 716.0,255.9 730.0,184.0 744.0,257.3" fill="none" stroke="#347f62" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
 <text x="16" y="283" font-size="11" fill="#656d76">52 WEEKS AGO</text>
 <text x="744" y="283" font-size="11" text-anchor="end" fill="#656d76">NOW</text>
-<text x="16" y="306" font-size="11" fill="#656d76">18 repositories analysed · 410 contributions · GitHub data</text>
+<text x="16" y="306" font-size="11" fill="#656d76">19 repositories analysed · 467 contributions · GitHub data</text>
 </svg>
